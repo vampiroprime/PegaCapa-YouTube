@@ -27,5 +27,4 @@ Alterações nesta política
 Se as práticas de privacidade ou o funcionamento da extensão mudarem, esta política será atualizada. A data de atualização será alterada para indicar a revisão mais recente.
 
 Contato
-Para dúvidas sobre esta política ou sobre a privacidade da extensão, entre em contato com o desenvolvedor: [vampirog40@gmail.com
-].
+Para dúvidas sobre esta política ou sobre a privacidade da extensão, entre em contato com o desenvolvedor: [vampirog40@gmail.com].
